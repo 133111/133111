@@ -18,13 +18,13 @@
 ```yaml
 Real Time Status
 Name      : hann_tech
-Role      : Web Dev, IOT, Network & linux player
-Languange Mastered  : html5, css, PHP, JS, sql, c++
-other     : tailwind, figma. laravel(10&11), Git, mySql, MariaDB
+Role      : Full Stack Developer, IOT, Network System and Linux
+Stack  : Markup, css3, PHP, JS, sql, c++
+other     : tailwind, bootstrap, figma, laravel, Git, mySql, docker
 Pronoun   : he/him/else
-Status    : Students, beginner fullstack developer
+Status    : Students
 Location  : Indonesia 🇮🇩
-Hobby     : IOT experiments, learn, Gamers, Web Build
+Hobby     : games
 ```
 
 <br clear="right"/>
